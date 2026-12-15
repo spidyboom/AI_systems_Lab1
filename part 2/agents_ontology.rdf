@@ -1,0 +1,445 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="http://www.semanticweb.org/deadbeat/ontologies/2026/11/untitled-ontology-5/"
+     xml:base="http://www.semanticweb.org/deadbeat/ontologies/2026/11/untitled-ontology-5/"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     xmlns:agents="http://example.org/agents#">
+    <owl:Ontology rdf:about="http://example.org/agents"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://example.org/agents#alliedWith -->
+
+    <owl:ObjectProperty rdf:about="http://example.org/agents#alliedWith">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:domain rdf:resource="http://example.org/agents#Agent"/>
+        <rdfs:range rdf:resource="http://example.org/agents#Agent"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://example.org/agents#hasFaction -->
+
+    <owl:ObjectProperty rdf:about="http://example.org/agents#hasFaction">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:domain rdf:resource="http://example.org/agents#Agent"/>
+        <rdfs:range rdf:resource="http://example.org/agents#Faction"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://example.org/agents#hasWeapon -->
+
+    <owl:ObjectProperty rdf:about="http://example.org/agents#hasWeapon">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:domain rdf:resource="http://example.org/agents#Agent"/>
+        <rdfs:range rdf:resource="http://example.org/agents#Weapon"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://example.org/agents#kills -->
+
+    <owl:ObjectProperty rdf:about="http://example.org/agents#kills">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:domain rdf:resource="http://example.org/agents#Agent"/>
+        <rdfs:range rdf:resource="http://example.org/agents#Agent"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Data properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://example.org/agents#hasMount -->
+
+    <owl:DatatypeProperty rdf:about="http://example.org/agents#hasMount">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+        <rdfs:domain rdf:resource="http://example.org/agents#Agent"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://example.org/agents#isMale -->
+
+    <owl:DatatypeProperty rdf:about="http://example.org/agents#isMale">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+        <rdfs:domain rdf:resource="http://example.org/agents#Agent"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://example.org/agents#Agent -->
+
+    <owl:Class rdf:about="http://example.org/agents#Agent"/>
+    
+
+
+    <!-- http://example.org/agents#Demon_Hunter -->
+
+    <owl:Class rdf:about="http://example.org/agents#Demon_Hunter">
+        <rdfs:subClassOf rdf:resource="http://example.org/agents#Agent"/>
+    </owl:Class>
+    
+
+
+    <!-- http://example.org/agents#Druid -->
+
+    <owl:Class rdf:about="http://example.org/agents#Druid">
+        <rdfs:subClassOf rdf:resource="http://example.org/agents#Agent"/>
+    </owl:Class>
+    
+
+
+    <!-- http://example.org/agents#Faction -->
+
+    <owl:Class rdf:about="http://example.org/agents#Faction"/>
+    
+
+
+    <!-- http://example.org/agents#Faction_1 -->
+
+    <owl:Class rdf:about="http://example.org/agents#Faction_1">
+        <rdfs:subClassOf rdf:resource="http://example.org/agents#Faction"/>
+    </owl:Class>
+    
+
+
+    <!-- http://example.org/agents#Faction_2 -->
+
+    <owl:Class rdf:about="http://example.org/agents#Faction_2">
+        <rdfs:subClassOf rdf:resource="http://example.org/agents#Faction"/>
+    </owl:Class>
+    
+
+
+    <!-- http://example.org/agents#Faction_3 -->
+
+    <owl:Class rdf:about="http://example.org/agents#Faction_3">
+        <rdfs:subClassOf rdf:resource="http://example.org/agents#Faction"/>
+    </owl:Class>
+    
+
+
+    <!-- http://example.org/agents#Mage -->
+
+    <owl:Class rdf:about="http://example.org/agents#Mage">
+        <rdfs:subClassOf rdf:resource="http://example.org/agents#Agent"/>
+    </owl:Class>
+    
+
+
+    <!-- http://example.org/agents#Paladin -->
+
+    <owl:Class rdf:about="http://example.org/agents#Paladin">
+        <rdfs:subClassOf rdf:resource="http://example.org/agents#Agent"/>
+    </owl:Class>
+    
+
+
+    <!-- http://example.org/agents#Priest -->
+
+    <owl:Class rdf:about="http://example.org/agents#Priest">
+        <rdfs:subClassOf rdf:resource="http://example.org/agents#Agent"/>
+    </owl:Class>
+    
+
+
+    <!-- http://example.org/agents#Ranger -->
+
+    <owl:Class rdf:about="http://example.org/agents#Ranger">
+        <rdfs:subClassOf rdf:resource="http://example.org/agents#Agent"/>
+    </owl:Class>
+    
+
+
+    <!-- http://example.org/agents#Rogue -->
+
+    <owl:Class rdf:about="http://example.org/agents#Rogue">
+        <rdfs:subClassOf rdf:resource="http://example.org/agents#Agent"/>
+    </owl:Class>
+    
+
+
+    <!-- http://example.org/agents#Shaman -->
+
+    <owl:Class rdf:about="http://example.org/agents#Shaman">
+        <rdfs:subClassOf rdf:resource="http://example.org/agents#Agent"/>
+    </owl:Class>
+    
+
+
+    <!-- http://example.org/agents#Warlock -->
+
+    <owl:Class rdf:about="http://example.org/agents#Warlock">
+        <rdfs:subClassOf rdf:resource="http://example.org/agents#Agent"/>
+    </owl:Class>
+    
+
+
+    <!-- http://example.org/agents#Warrior -->
+
+    <owl:Class rdf:about="http://example.org/agents#Warrior">
+        <rdfs:subClassOf rdf:resource="http://example.org/agents#Agent"/>
+    </owl:Class>
+    
+
+
+    <!-- http://example.org/agents#Weapon -->
+
+    <owl:Class rdf:about="http://example.org/agents#Weapon"/>
+    
+
+
+    <!-- http://example.org/agents#object_13 -->
+
+    <owl:Class rdf:about="http://example.org/agents#object_13">
+        <rdfs:subClassOf rdf:resource="http://example.org/agents#Weapon"/>
+    </owl:Class>
+    
+
+
+    <!-- http://example.org/agents#object_42 -->
+
+    <owl:Class rdf:about="http://example.org/agents#object_42">
+        <rdfs:subClassOf rdf:resource="http://example.org/agents#Weapon"/>
+    </owl:Class>
+    
+
+
+    <!-- http://example.org/agents#object_7 -->
+
+    <owl:Class rdf:about="http://example.org/agents#object_7">
+        <rdfs:subClassOf rdf:resource="http://example.org/agents#Weapon"/>
+    </owl:Class>
+    
+
+
+    <!-- http://example.org/agents#object_99 -->
+
+    <owl:Class rdf:about="http://example.org/agents#object_99">
+        <rdfs:subClassOf rdf:resource="http://example.org/agents#Weapon"/>
+    </owl:Class>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Individuals
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://example.org/agents#agent_001 -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/agents#agent_001">
+        <rdf:type rdf:resource="http://example.org/agents#Warrior"/>
+        <agents:hasFaction rdf:resource="http://example.org/agents#faction_1"/>
+        <agents:hasWeapon rdf:resource="http://example.org/agents#object_42"/>
+        <agents:kills rdf:resource="http://example.org/agents#agent_005"/>
+        <agents:hasMount rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</agents:hasMount>
+        <agents:isMale rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</agents:isMale>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/agents#agent_002 -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/agents#agent_002">
+        <rdf:type rdf:resource="http://example.org/agents#Mage"/>
+        <agents:alliedWith rdf:resource="http://example.org/agents#agent_004"/>
+        <agents:hasFaction rdf:resource="http://example.org/agents#faction_1"/>
+        <agents:hasMount rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</agents:hasMount>
+        <agents:isMale rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</agents:isMale>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/agents#agent_003 -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/agents#agent_003">
+        <rdf:type rdf:resource="http://example.org/agents#Rogue"/>
+        <agents:hasFaction rdf:resource="http://example.org/agents#faction_1"/>
+        <agents:hasMount rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</agents:hasMount>
+        <agents:isMale rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</agents:isMale>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/agents#agent_004 -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/agents#agent_004">
+        <rdf:type rdf:resource="http://example.org/agents#Shaman"/>
+        <agents:hasFaction rdf:resource="http://example.org/agents#faction_2"/>
+        <agents:hasWeapon rdf:resource="http://example.org/agents#object_99"/>
+        <agents:hasMount rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</agents:hasMount>
+        <agents:isMale rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</agents:isMale>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/agents#agent_005 -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/agents#agent_005">
+        <rdf:type rdf:resource="http://example.org/agents#Paladin"/>
+        <agents:hasFaction rdf:resource="http://example.org/agents#faction_1"/>
+        <agents:hasMount rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</agents:hasMount>
+        <agents:isMale rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</agents:isMale>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/agents#agent_006 -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/agents#agent_006">
+        <rdf:type rdf:resource="http://example.org/agents#Ranger"/>
+        <agents:hasFaction rdf:resource="http://example.org/agents#faction_2"/>
+        <agents:hasWeapon rdf:resource="http://example.org/agents#object_7"/>
+        <agents:hasMount rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</agents:hasMount>
+        <agents:isMale rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</agents:isMale>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/agents#agent_007 -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/agents#agent_007">
+        <rdf:type rdf:resource="http://example.org/agents#Druid"/>
+        <agents:hasMount rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</agents:hasMount>
+        <agents:isMale rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</agents:isMale>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/agents#agent_008 -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/agents#agent_008">
+        <rdf:type rdf:resource="http://example.org/agents#Demon_Hunter"/>
+        <agents:hasFaction rdf:resource="http://example.org/agents#faction_3"/>
+        <agents:hasWeapon rdf:resource="http://example.org/agents#object_13"/>
+        <agents:kills rdf:resource="http://example.org/agents#agent_007"/>
+        <agents:hasMount rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</agents:hasMount>
+        <agents:isMale rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</agents:isMale>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/agents#agent_009 -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/agents#agent_009">
+        <rdf:type rdf:resource="http://example.org/agents#Priest"/>
+        <agents:hasMount rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</agents:hasMount>
+        <agents:isMale rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</agents:isMale>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/agents#agent_010 -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/agents#agent_010">
+        <rdf:type rdf:resource="http://example.org/agents#Warlock"/>
+        <agents:hasFaction rdf:resource="http://example.org/agents#faction_2"/>
+        <agents:hasMount rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</agents:hasMount>
+        <agents:isMale rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</agents:isMale>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/agents#faction_1 -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/agents#faction_1">
+        <rdf:type rdf:resource="http://example.org/agents#Faction_1"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/agents#faction_2 -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/agents#faction_2">
+        <rdf:type rdf:resource="http://example.org/agents#Faction_2"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/agents#faction_3 -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/agents#faction_3">
+        <rdf:type rdf:resource="http://example.org/agents#Faction_3"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/agents#object_13 -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/agents#object_13">
+        <rdf:type rdf:resource="http://example.org/agents#object_13"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/agents#object_42 -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/agents#object_42">
+        <rdf:type rdf:resource="http://example.org/agents#object_42"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/agents#object_7 -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/agents#object_7">
+        <rdf:type rdf:resource="http://example.org/agents#object_7"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/agents#object_99 -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/agents#object_99">
+        <rdf:type rdf:resource="http://example.org/agents#object_99"/>
+    </owl:NamedIndividual>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+
